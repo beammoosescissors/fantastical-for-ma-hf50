@@ -1,4 +1,4 @@
-
+Enhance Fantastical for macOS with Fantastical for macOS secure Macro: note encryption & tags, the #1 macro. Includes note encryption and tags for a smoother experience.
 
 
 
